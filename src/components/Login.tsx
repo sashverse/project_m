@@ -2,6 +2,7 @@ import { useState } from "react";
 import { FiMail, FiLock, FiEye, FiEyeOff } from "react-icons/fi";
 import { login } from "../apis/auth";
 import { useNavigate } from "react-router-dom";
+import Navbar from "./Navbar";
 
 const Login = (props:any) => {
   const [showPassword, setShowPassword] = useState<boolean>(false);
@@ -22,9 +23,9 @@ const Login = (props:any) => {
 
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-50 to-white px-6">
+    <>
+<div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-indigo-50 to-white px-6">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
-
         {/* Title */}
         <div className="text-center mb-8">
           <h2 className="text-2xl font-semibold text-gray-800">
@@ -105,6 +106,8 @@ const Login = (props:any) => {
 
       </div>
     </div>
+    </>
+    
   );
 };
 

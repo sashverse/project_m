@@ -1,0 +1,10 @@
+const OuterModal = () => {
+    return (
+         <div className="modal">
+      <div>I'm a modal dialog</div>
+      <button>Close</button>
+    </div>
+    )
+};
+
+export  default OuterModal;

@@ -45,7 +45,7 @@ const Navbar: React.FC = () => {
             </a>
 
               <a
-              href="#"
+              href="/login"
               className="flex items-center space-x-2 hover:text-indigo-600 transition"
             >
               <FiLogIn size={18} />
@@ -53,7 +53,7 @@ const Navbar: React.FC = () => {
             </a>
 
             <a
-              href="#"
+              href="/register"
               className="flex items-center space-x-2 hover:text-indigo-600 transition"
             >
               <FiUser size={18} />
