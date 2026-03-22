@@ -1,54 +1,15 @@
-import { createContext, useCallback, useMemo, useRef, useState } from "react";
-import Navbar from "../components/Navbar";
-import Register from "../components/Register";
-import Login from "../components/Login";
-import Footer from "../components/Footer";
-import Test from "../components/Test";
-import Counter from "../components/Counter";
-import ClassComp from "../components/ClassComp";
+import axios from "axios";
 
-type contextType = {
-  name: string,
-  age: number
-}
-export const MyContext = createContext<contextType | undefined>(undefined);
 
 const Homepage = () => {
-  const [show, setShow] = useState<boolean>(false);
-  const [input, setInput] = useState("");
-
-  // const handleInput = useCallback((e:any)=>{
-  //   setInput(e.target.value)
-  // }, []);
-  // const handleInput = (e:any)=>{
-  //   setInput(e.target.value)
-  // };
-
-  const handleInput = useCallback((e:any)=>{
-    setInput(e.target.value)
-  }, []);
-
-  const double = useMemo(()=>{
-    // heavy caluclation
-  }, []);
-
-const inputRef = useRef(null);
-
-
+  const apiUrl =  import.meta.env.VITE_API_URL;
+  const handleClick=async()=>{
+    await axios.get(apiUrl);
+  }
   return (
     <div>
-
-       <MyContext.Provider value={{name:"santhosh", age: 24}}>
-        {/* <Counter/> */}
-        {/* <Test/> */}
-        <ClassComp/>
-         {/* <Navbar/>
-                 <input onChange={handleInput} className="border m-10" type="text" placeholder="type something..."/>
-         <Test/>
-        {show ? <Register show={show} setShow={setShow}/> : <Login show={show} setShow={setShow}/>}
-        <Footer/> */}
-       </MyContext.Provider>
-      
+      <h1>Welcometohomepage hi{apiUrl}</h1>
+      <button onClick={handleClick}>click</button>
     </div>
   )
 }

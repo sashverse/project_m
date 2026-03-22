@@ -2,7 +2,6 @@ import { useState } from "react";
 import { FiMail, FiLock, FiEye, FiEyeOff } from "react-icons/fi";
 import { login } from "../apis/auth";
 import { useNavigate } from "react-router-dom";
-import Navbar from "./Navbar";
 
 const Login = (props:any) => {
   const [showPassword, setShowPassword] = useState<boolean>(false);

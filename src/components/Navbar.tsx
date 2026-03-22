@@ -1,4 +1,4 @@
-import React, { useContext, useState } from "react";
+import React, { useState } from "react";
 import {
   FiMenu,
   FiX,
@@ -8,14 +8,14 @@ import {
   FiUser,
   FiLogIn,
 } from "react-icons/fi";
-import { MyContext } from "../pages/homepage";
+// import { MyContext } from "../pages/homepage";
 
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState<boolean>(false);
-  const contextData = useContext(MyContext) as any;
+  // const contextData = useContext(MyContext) as any;
 
-  console.log(contextData);
+  // console.log(contextData);
 
   return (
     <nav className="bg-white shadow-sm border-b sticky top-0 z-50">

@@ -1,4 +1,4 @@
-import React, { Component } from 'react'
+import  { Component } from 'react'
 
 export class ClassComp extends Component {
     constructor(props:any){
@@ -14,9 +14,6 @@ export class ClassComp extends Component {
         console.log(this.state)
     };
 
-    componentDidUpdate(prevProps: Readonly<{}>, prevState: Readonly<{}>, snapshot?: any): void {
-        
-    };
 
 
       render() {
